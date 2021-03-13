@@ -6,13 +6,14 @@ Once downloaded, include the project SimConnectHelper within your own solution a
 
 Now, in each class where you intend to interact with MSFS 2020, add 2 using statements like so:
 
-using SimConnectHelper;
-using SimConnectHelper.Common;
+> using SimConnectHelper;
+
+> using SimConnectHelper.Common;
 
 That's it!
 
 You can now use the static class SimConnectHandler to communicate with MSFS 2020, like this:
 
-SimConnectHandler.Connect();
+> SimConnectHandler.Connect();
 
-SimConnectHandler.Disconnect();
+> SimConnectHandler.Disconnect();
